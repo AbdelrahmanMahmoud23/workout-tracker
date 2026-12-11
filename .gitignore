@@ -1,0 +1,4 @@
+*.json.bak
+*backup*.json
+workout-history*.csv
+.DS_Store
